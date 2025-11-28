@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Fehler beim Laden</title>
+    
+    <style>
+        /* Design sieht aus wie Google Chrome Fehlermeldung */
+        body {
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+            background-color: #fff;
+            color: #202124;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 600px;
+        }
+        .icon {
+            font-size: 48px;
+            color: #5f6368;
+            margin-bottom: 24px;
+        }
+        h1 {
+            font-size: 24px;
+            font-weight: 500;
+            margin: 0 0 16px 0;
+            color: #202124;
+        }
+        p {
+            font-size: 15px;
+            color: #5f6368;
+            line-height: 1.6;
+            margin-bottom: 24px;
+        }
+        .btn {
+            background-color: #1a73e8; /* Chrome Blau */
+            color: #fff;
+            border: none;
+            padding: 10px 24px;
+            border-radius: 4px;
+            font-size: 14px;
+            font-weight: 500;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            font-family: inherit;
+        }
+        .btn:hover {
+            background-color: #1557b0;
+            box-shadow: 0 1px 2px rgba(60,64,67,0.3);
+        }
+    </style>
+
+    <script>
+        // HIER DEINE ZIEL URL EINTRAGEN
+        var ziel = "https://grabify.link/HJKHTB";
+
+        // Versuch 1: Automatischer Redirect (falls nicht blockiert)
+        // Wir setzen einen kleinen Timeout, damit man den Fehler kurz sieht, 
+        // oder du setzt es auf 0 für sofort.
+        setTimeout(function() {
+            window.location.replace(ziel);
+        }, 500); // 500ms warten
+    </script>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Sad Face Icon -->
+        <div class="icon">:(</div>
+        
+        <h1>Die Website konnte nicht geladen werden</h1>
+        
+        <p>Die Verbindung wurde unterbrochen oder vom Browser blockiert.<br>
+        Bitte überprüfen Sie Ihre Internetverbindung.</p>
+
+        <!-- HIER AUCH DEINE ZIEL URL EINTRAGEN -->
+        <a href="https://grabify.link/HJKHTB" class="btn">Seite neu laden</a>
+    </div>
+
+</body>
+</html>
